@@ -65,14 +65,15 @@ Here are some ideas to get you started:
 
 ### Hi, I'm VEERA SHANKAR GANGARAPU
 
-- 🎓 [B.Tech_Electronics_and_Communication_Engineering] Graduate from [Chaitanya_Bharathi_Institute_of_Technology_(Autonomous),Proddatur.].
-- 💻 Passionate about [Embedded Systems, Firmware Development, and Hardware Design].
+- 🎓 B.Tech Electronics and Communication Engineering Graduate from Chaitanya Bharathi Institute of Technology (Autonomous),Proddatur.
+- 💻 Passionate about Embedded Systems, Firmware Development, and Hardware Design.
 - 🔧 Exploring Embedded Systems and Hardware Technologies.
-- ⚡ Interested in [Microcontrollers, PCB Design, IoT, Embedded C, Robotics, and Hardware-Software Integration].
-- 🌱 Currently learning [learning C++, SystemC, Embedded Linux, and Advanced Embedded Systems Development].
+- ⚡ Interested in Microcontrollers, PCB Design, IoT, Embedded C, Robotics, and Hardware-Software Integration.
+- 🌱 Currently learning learning C++, SystemC, Embedded Linux, and Advanced Embedded Systems Development.
 - 🚀 Working on projects that connect hardware and software.
-- 🎯 Goal: To become a skilled [To become a skilled Embedded Systems and Firmware Engineer].
-- 📫 Reach me at: [gangarapuveera7@gmail.com].
+- 🎯 Goal: To become a skilled To become a skilled Embedded Systems and Firmware Engineer.
+- 📫 Reach me at: gangarapuveera7@gmail.com.
+- 🖇️ Reach me at: https://www.linkedin.com/in/veerashankar-gangarapu-646191264
 
 **My Philosophy:** Learn something new every day and turn knowledge into practical solutions.
 
@@ -84,7 +85,7 @@ Here are some ideas to get you started:
 
 <br><br>
 
-**[VEERA_SHANKAR_GANGARAPU]**
+**VEERA SHANKAR GANGARAPU**
 
 <sub>Engineer | Developer | Learner</sub>
 
